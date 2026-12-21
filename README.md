@@ -7,9 +7,23 @@ bridging rigorous system architecture with creative game design.
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=java,py,cpp,c,js,ts,nextjs,react,nodejs,hibernate,unreal,unity&theme=dark&perline=12" alt="Java, Python, C++, C, JavaScript, TypeScript, Next.js, React, Node.js, Hibernate, Unreal Engine, Unity" />
-
+<table>
+<tr>
+<td align="center" valign="top">
+<b>💻 Languages</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=java,py,cpp,c,js,ts&theme=dark&perline=3" alt="Java, Python, C++, C, JavaScript, TypeScript" />
+</td>
+<td align="center" valign="top">
+<b>🌐 Web &amp; backend</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,hibernate&theme=dark&perline=2" alt="Next.js, React, Node.js, Hibernate" />
+</td>
+<td align="center" valign="top">
+<b>🎮 Games</b><br/><br/>
+<img src="https://skillicons.dev/icons?i=unreal,unity&theme=dark&perline=2" alt="Unreal Engine, Unity" /><br/><br/>
 <img src="https://img.shields.io/badge/Blueprints-Visual_Scripting-1a1b27?style=flat-square&logo=unrealengine&logoColor=white" alt="Blueprints visual scripting" />
+</td>
+</tr>
+</table>
 
 </div>
 
