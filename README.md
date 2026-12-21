@@ -5,7 +5,6 @@
 I'm a software engineer and game developer who loves building complex systems and immersive experiences,
 bridging rigorous system architecture with creative game design.
 
-<a href="https://www.linkedin.com/in/abhiramptp/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;<a href="https://discord.com/users/743823554365095948"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>&nbsp;<a href="https://www.last.fm/user/Rams_04"><img src="https://img.shields.io/badge/Last.fm-D51007?style=for-the-badge&logo=last.fm&logoColor=white" alt="Last.fm"/></a>
 
 </div>
 
