@@ -4,7 +4,7 @@
 
 <img src="./header.svg" width="600" alt="Hi there, I'm Rams! 👋" />
 
-I am a software engineer and game developer with a passion for building complex systems and immersive experiences. I love bridging the gap between rigorous system architecture and creative game design.
+I'm a software engineer and game developer from Kerala. I like building fun stuff: dev tools, bots and games, usually a few side projects at once.
 
 ---
 
@@ -64,7 +64,7 @@ I am a software engineer and game developer with a passion for building complex 
 
 ### 🎮 Discord Activity
 
-<a href="https://discord.com/users/743823554365095948"><img src="./discord-banner.png" width="410" alt="" /><br/><img src="https://lanyard.cnrad.dev/api/743823554365095948?idleMessage=Probably%20touching%20grass.&theme=dark&bg=0F2417&animated=true&showDisplayName=true&borderRadius=12px" alt="Discord Presence"></a>
+<a href="https://discord.com/users/743823554365095948"><img src="https://lanyard.cnrad.dev/api/743823554365095948?idleMessage=Probably%20touching%20grass.&theme=dark&bg=1a1b27&animated=true&showDisplayName=true&borderRadius=12px" alt="Discord Presence"></a>
 
 <br/>
 <br/>
